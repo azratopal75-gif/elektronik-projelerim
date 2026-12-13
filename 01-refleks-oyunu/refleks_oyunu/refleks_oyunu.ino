@@ -69,7 +69,7 @@ void loop() {
   // Bas!
   digitalWrite(LED_BAS, HIGH);
   digitalWrite(BUZZER, HIGH);
-  delay(80);
+  delay(200);
   digitalWrite(BUZZER, LOW);
   unsigned long isikZamani = millis();
 
