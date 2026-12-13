@@ -12,7 +12,7 @@ dirençler (220Ω, 330Ω, 1K, 10K, 100K), 5 buton, 7 segment ekran, potansiyomet
 
 | # | Proje | Öğrendiğim şey | Durum |
 |---|-------|----------------|-------|
-| 01 | [Refleks oyunu](01-refleks-oyunu/) | Giriş, çıkış, zamanlama | Başlanmadı |
+| 01 | [Refleks oyunu](01-refleks-oyunu/) | Giriş, çıkış, zamanlama, GND | Bitti ✅ |
 | 02 | Elektronik zar | 7 segment ekran, rastgele sayı | Planlandı |
 | 03 | Akıllı oda istasyonu | Sensör okuma, LCD | Planlandı |
 

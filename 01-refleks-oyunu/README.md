@@ -1,7 +1,7 @@
 # 01 - Refleks Oyunu
 
-**Tarih:** 
-**Durum:** Başlanmadı
+**Tarih:** 13.12.2026
+**Durum:** Bitti ✅ (buzzer hariç)
 
 ## Ne yapıyor?
 
@@ -51,11 +51,24 @@ Sonra **Araçlar > Seri Port Ekranı**'nı aç (9600 baud) ve skoru izle.
 
 ## Sorunlar ve çözümler
 
-- 
+- **Sorun:** Arduino IDE kartı "Arduino Mega" olarak gösterdi.
+  **Çözüm:** "Select other board and port" ile **Arduino Uno** + **COM3** seçildi.
+- **Sorun:** "arduino-verify-sketch cannot be executed" hatası, kod yüklenmedi.
+  **Çözüm:** IDE kapatılıp açıldı, Upload (→) butonuna fareyle basıldı.
+- **Sorun:** Butona basınca Serial Monitor hep `1` gösterdi.
+  **Çözüm:** Kablo pin 2'ye değil yanındaki deliğe takılıydı. Kabloyu yazının tam üstündeki deliğe takınca düzeldi.
+- **Sorun:** Hiçbir LED yanmadı.
+  **Çözüm:** LED'lerin kısa bacaklarının olduğu (−) sıraya Arduino'dan hiç GND gelmiyordu. Arduino GND → (−) sıra kablosu eklenince hepsi yandı.
+- **Sorun:** Buzzer (TMB12A05, aktif) hiç ötmedi.
+  **Durum:** Büyük ihtimalle bozuk, oyun şimdilik buzzer'sız oynanıyor.
 
 ## Ne öğrendim?
 
-- 
+- Breadboard'da **aynı numaralı sütundaki** delikler bağlıdır, harf değil.
+- **Bütün parçaların GND'si ortak olmalı.** En kolayı: Arduino'dan (−) sıraya tek bir GND kablosu, diğer her şeyin GND'si o sıraya.
+- Arduino'da pin deliklerine **tam yukarıdan bakarak** takmak lazım, bir yana kaymak çok kolay.
+- Bir şey çalışmayınca parça parça test etmek (Serial Monitor ile pin okumak, pinleri tek tek yakmak) sorunu bulmanın en hızlı yolu.
+- `INPUT_PULLUP` ile buton basılınca `0`, basılmayınca `1` okur.
 
 ## Geliştirme fikirleri
 
